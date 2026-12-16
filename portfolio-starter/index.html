@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An accessible, scroll-led case-study template for designers.">
+<title>Case study starter | Roberto Bruni</title>
+<link rel="stylesheet" href="folio.css">
+<script src="folio.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="progress" aria-hidden="true"></div><div class="top-inner">
+<a class="signature" href="#main">Portfolio starter<small>Case-study template</small></a>
+<nav class="site-nav" aria-label="Main"><a href="#process">Process</a><a href="#reflection">Reflection</a></nav>
+<button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause motion</button>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="case-hero shell" aria-labelledby="case-title">
+<div class="hero-copy"><p class="chapter-tag">Design template</p><h1 id="case-title">Make the process visible.</h1><p class="deck">A reusable editorial layout for explaining a design challenge, showing decisions and reflecting on outcomes.</p><a class="pill" href="#process">Explore the structure</a></div>
+<div class="hero-visual"><figure class="lead-art">
+<a class="art-frame" href="demo-layout.svg" data-zoom aria-label="Enlarge example wireframe"><img src="demo-layout.svg" alt="Abstract wireframe of a heading, main panel and three cards" height="520" width="800"><span class="zoom-ind" aria-hidden="true">+</span></a>
+<figcaption>Original wireframe illustration for this template, not evidence of a client project.</figcaption>
+</figure></div>
+<dl class="case-meta"><div><dt>Purpose</dt><dd>Reusable portfolio layout</dd></div><div><dt>Medium</dt><dd>HTML, CSS and JavaScript</dd></div><div><dt>Status</dt><dd>Example template</dd></div></dl>
+</section>
+<nav class="chapter-nav" aria-label="Case study chapters"><div class="shell">
+<a href="#process" data-chapter-link>Process</a><a href="#decisions" data-chapter-link>Decisions</a><a href="#reflection" data-chapter-link>Reflection</a>
+</div></nav>
+<section class="chapter" id="process" data-scene aria-labelledby="process-title">
+<div class="chapter-inner shell"><div class="chapter-copy scroll-visual"><p class="chapter-tag">Process</p><h2 id="process-title">Start with the problem.</h2><p>Describe the intended users, the design constraint and what you needed to understand before proposing a solution.</p></div><div class="chapter-art"><figure class="artefact scroll-visual"><a class="art-frame" href="demo-layout.svg" data-zoom><img src="demo-layout.svg" alt="Example interface wireframe" width="800" height="520" loading="lazy"><span class="zoom-ind" aria-hidden="true">+</span></a><figcaption>Use a relevant research artefact or sketch here when adapting the template.</figcaption></figure></div></div>
+</section>
+<section class="chapter chapter-reverse" id="decisions" data-scene aria-labelledby="decisions-title">
+<div class="chapter-inner shell"><div class="chapter-copy scroll-visual"><p class="chapter-tag">Decisions</p><h2 id="decisions-title">Show why it changed.</h2><p>Explain how constraints and feedback informed your layout. Distinguish observations from assumptions.</p></div><div class="chapter-art"><figure class="artefact scroll-visual"><a class="art-frame" href="demo-layout.svg" data-zoom><img src="demo-layout.svg" alt="Neutral example of a reusable card grid" width="800" height="520" loading="lazy"><span class="zoom-ind" aria-hidden="true">+</span></a><figcaption>Replace the neutral image with your own design iteration and an accurate caption.</figcaption></figure></div></div>
+</section>
+<section class="outcome shell" id="reflection" data-scene aria-labelledby="reflection-title"><p class="chapter-tag">Reflection</p><h2 id="reflection-title">Separate outcomes from ambitions.</h2><p>Record what was actually tested, what remains unresolved and how you would evaluate success. Never invent user feedback or metrics.</p></section>
+</main>
+<footer class="footer"><div class="shell"><span>Roberto Bruni · Open design tools</span><a href="#main">Back to top</a></div></footer>
+<dialog id="art-dialog" aria-label="Enlarged image"><button type="button" data-close aria-label="Close enlarged image">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+</body>
+</html>
